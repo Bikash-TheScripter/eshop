@@ -1,6 +1,7 @@
 // Carousel functionality
 let currentSlide = 0;
 const totalSlides = 3;
+console.log('hi')
 
 function nextSlide() {
     currentSlide = (currentSlide + 1) % totalSlides;
